@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+	    <title>Robot Builder</title>
+		<link rel = "stylesheet" href = "project2Styles.css"/>
+		<style>
+		    .colorStatus
+			{
+			    color : #85091d;
+			}
+		</style>
+		<script src = "project2Utilities.js"></script>
+	</head>
+	<body onload = "initialize();">
+	    <p id = "opening">Welcome to the Robot Builder!<br/></p>
+		<h2 id = "opening2">Pick a character below and use the control panel to build your own robot!<br/><br/></h2>
+	    <h1 id = "name"></h1>
+		<br/>
+        <div id = "chassisImg">
+		    <img src = "emptybox.png">
+		</div>
+		<br/>
+		<span id = "img">
+		    <img onclick = "changeImg1();" src = "sentinelPrime.png">
+		    <img onclick = "changeImg2();" src = "optimusPrime.png">
+		    <img onclick = "changeImg3();" src = "megatron.png">
+		    <img onclick = "changeImg4();" src = "shockwave.png">
+		    <img onclick = "changeImg5();" src = "lockdown.png">
+		</span>
+	    <br/>
+		<hr/>
+		<br/>
+		<h1 id = "name2">Control Panel</h1>
+		<ul>
+		    <li><h3 class = "colorStatus" id = "powerSupply">No Power Installed</h3></li>
+			<span id = "buttons6">
+			    <button onclick = "supplySelect('hydro');">Hydro</button>
+			    <button onclick = "supplySelect('nuclear');">Nuclear</button>
+			    <button onclick = "supplySelect('solar');">Solar</button>
+			</span>
+			<br/><br/>
+		    <li><h3 class = "colorStatus" id = "powerOutput">Power Level: 0</h3></li>
+			<span id = "buttons1">
+			    <br/><br/>
+			    <button onclick = "powerChange(1);">Add 1</button>
+			    <button onclick = "powerChange(-1);">Subtract 1</button>
+			</span>
+			<br/><br/>
+			<li><h3 class = "colorStatus" id = "speedOutput">Top Speed: 0</h3></li>
+			<span id = "buttons2">
+			    <br/><br/>
+			    <button onclick = "speedChange(1);">Add 1</button>
+			    <button onclick = "speedChange(-1);">Subtract 1</button>
+			</span>
+			<br/><br/>
+			<li><h3 class = "colorStatus" id = "integrityOutput">Structural Integrity: 0</h3></li>
+			<span id = "buttons3">
+			    <br/><br/>
+			    <button onclick = "structureChange(1);">Add 1</button>
+			    <button onclick = "structureChange(-1);">Subtract 1</button>
+			</span>
+			<br/><br/>
+			<li><h3 class = "colorStatus" id = "scannerStatus">Scanners: Off</h3></li>
+			<span id = "buttons4">
+			    <br/><br/>
+			    <button id = "scannerStatus2" onclick = "scannerChange();">Turn On</button>
+			</span>
+			<br/><br/>
+			<li><h3 class = "colorStatus" id = "defenseSystems">Defensive Systems: Off</h3></li>
+			<span id = "buttons5">
+			    <br/><br/>
+			    <button id = "defenseSystems2" onclick = "changeDefensive();">Turn On</button>
+			</span>
+			<br/><br/>
+		</ul>
+		<hr/>
+		<br/><br/>
+		<span id = "buttons7">
+		    <button id = "finish" onclick = "finalize();">Finalize</button>
+		</span>
+	</body>
+</html>
+
+
+
